@@ -74,3 +74,4 @@ O design utiliza uma paleta quente e aconchegante que remete ao café:
 | `amber-500` | #f59e0b | Badges, ícones |
 | `amber-600` | #d97706 | Botões principais |
 | `amber-700` | #b45309 | Hover de botões |
+
